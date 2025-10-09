@@ -54,18 +54,6 @@ const piyush = {
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PIYUSH-SATIYA&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=PIYUSH-SATIYA&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
 ## 🎯 Current Goals
 
 - 🔭 Building more full-stack applications with scalable architecture
