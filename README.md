@@ -16,7 +16,7 @@
 
 ## 🚀 About Me
 
-I'm a student developer passionate about creating efficient, scalable solutions. When I'm not coding, you'll find me exploring mathematics. I believe in writing clean code and building products that make a difference.
+CS undergraduate with focus on building things from first principles — operating systems, backend services, AI experiments, networking tools, and anything that pushes real technical depth. I work primarily with C, C++, Python, and JavaScript, TypeScript, and I care about clean engineering, practical architecture, and solving real problems with efficient code. Always exploring something new, always pushing for the next skill upgrade
 
 ```typescript
 const piyush = {
@@ -34,31 +34,35 @@ const piyush = {
 
 ### Frontend
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 ### Backend
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
 
-### Database & Cloud
+### Databases & Cloud
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat&logo=cloudinary&logoColor=white)
 
-### Languages
+### Languages & Systems
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
 </div>
+
 
 ---
 
 ## 🎯 Current Goals
 
 - 🔭 Building more full-stack applications with scalable architecture
-- 🌱 Deepening knowledge in machine learning
-- 👯 Looking to collaborate on open-source projects
+- 🌱 Deepening knowledge in Generative AI
 - 🎓 Continuous learning and skill enhancement
 
 ---
